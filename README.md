@@ -1,9 +1,3 @@
-<div align="center">
-  <img src="Banner.jpg" width="100%" alt="Denis Ergocmen — Cloud Engineering, Systems, Infrastructure">
-</div>
-
-<br>
-
 <h1 align="center">DENIS ERGÖÇMEN</h1>
 
 <p align="center">
